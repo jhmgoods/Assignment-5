@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+ <h1>Welcome</h1>
+ <ul>
+ {% for f in features %}
+ <li>{{ f }}</li>
+ {% endfor %}
+ </ul>
+ <hr>
+ <p>This website is built using Django, a high-level Python web framework that promotes rapid development and clean, pragmatic design. (For assignment purposes)</p>
+{% endblock %}
